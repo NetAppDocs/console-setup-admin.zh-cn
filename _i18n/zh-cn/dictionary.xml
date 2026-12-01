@@ -6187,7 +6187,6 @@
   <block id="9ebf544c1d9c2833a9338e1e70ee31de" category="list-text">\https://components.console.bluexp.netapp.com</block>
   <block id="e4f459430f502d8d3158a4b206057282" category="paragraph">NetApp Console 4.9.0 管理包含以下新功能。</block>
   <block id="7f862a4b8fc22b0af5dda5c9ababa346" category="cell">iam：TagRole</block>
-  <block id="ac63bb5663971c98e9ad66f59e257a30" category="summary">NetApp Console 是一款 SaaS 应用程序，使用 Console 代理来管理云和本地存储系统。NetApp Console 本地部署是一种自托管的无代理虚拟机，用于企业级 ONTAP 机群管理，具有策略实施、偏差修复和完整的数据主权功能。</block>
   <block id="e9136b652dc2f76f18a9d738127bb6a3" category="doc">比较 NetApp Console 和 NetApp Console 本地部署</block>
   <block id="b56346a21533cb3c02f75ab5cc7c59a8" category="doc">Console 代理 4.10.0</block>
   <block id="e25811fd33a54b98aaedd7e6a9ea664b" category="paragraph">4.10.0 版本同时支持标准模式和受限模式。</block>
@@ -6199,17 +6198,8 @@
   <block id="0e28c7401e87a8a34b310094e185c429" category="doc">了解 NetApp Console 中的身份联合</block>
   <block id="5d0a67c3c2ae237a4d67f9b0402e9f6e" category="doc">了解 NetApp Console 基于角色的访问控制</block>
   <block id="2afbfda002e90132791f5167feed883f" category="doc">NetApp Console 与 NetApp Console 本地部署的区别</block>
-  <block id="8e3ec462216d5097444b77ca00f80473" category="admonition">如果您管理云和本地环境并希望由 NetApp 处理平台基础架构，请选择 NetApp Console。如果您管理大型本地 ONTAP 环境并需要完整的数据主权和策略驱动的存储管理，请选择 NetApp Console 本地部署。</block>
-  <block id="d7500dc8af696cd476663bebb9d0fcb4" category="paragraph">NetApp 将 NetApp Console 作为 SaaS 应用程序进行托管和维护。您注册后即可立即开始管理存储。要管理存储系统，请在云或本地环境中部署轻量级 Console 代理。代理以出站方式连接到 NetApp Console 平台，NetApp 自动处理平台身份验证、升级和可用性。</block>
   <block id="773ad4889739d9b22df6b5f152501006" category="paragraph">NetApp Console 还支持受限模式（安装在您自己的公共云中，出站连接受限）和私有模式（安装在本地或云中，无需连接到 NetApp Console 平台，包括气隙环境）。</block>
-  <block id="5ceffe99385ecce35b5a538a16ca57cb" category="paragraph"><block ref="dc7c11e9da585b9fa1e35ca44da95ccc" category="inline-link-rx"></block>。</block>
-  <block id="6bc8e262d6c87c1cc67ba2e2ef69c080" category="paragraph">NetApp Console 支持最广泛的的存储系统，包括 Amazon FSx for ONTAP、Cloud Volumes ONTAP、Amazon S3、Google Cloud Storage、E-Series、StorageGRID 等云存储以及本地 ONTAP 集群。它提供了对全套 NetApp 数据服务的访问，包括 NetApp Backup and Recovery、NetApp Disaster Recovery、NetApp Ransomware Resilience、NetApp Copy and Sync 以及 NetApp Data Classification。NetApp Console 还提供支持合同功能，例如 Digital Advisor、Lifecycle Planning 和 Sustainability 仪表板。</block>
-  <block id="abd3ebf1d0176fca066a577a665824f3" category="paragraph">NetApp Console 最适合管理混合云环境的组织，这些组织需要最多的功能、更少的工作量来保持运行以及灵活的许可。</block>
-  <block id="78c9351d6bfa969cec1e259c5314fb98" category="inline-link">了解 NetApp Console^。</block>
-  <block id="a005dfa7e9da2ab070c9b2a2cc506605" category="paragraph"><block ref="a005dfa7e9da2ab070c9b2a2cc506605" category="inline-link-rx"></block></block>
   <block id="fae210aa9f9d8906ee39264d97001f11" category="section-title">NetApp Console 本地部署</block>
-  <block id="fcc4637d90c046c4a4ef32a9afdaa6fc" category="paragraph">NetApp Console 本地部署允许您完全在自己的本地基础架构中运行 NetApp Console 控制平面，管理流量不会离开您的环境。您可以使用虚拟设备映像将 Console 部署为虚拟机，并像 vCenter 环境中的任何其他虚拟机一样对其进行管理。无需 Console 代理。虚拟机直接与您的 ONTAP 集群通信。</block>
-  <block id="5fb781e175de9970e2718bb94cc3d721" category="paragraph">虽然 NetApp Console 私有模式也支持气隙和本地部署，但 Console 本地部署专为企业级 ONTAP 机群管理而设计。它增加了在任何 NetApp Console 部署模式下均不可用的功能：</block>
   <block id="0d7759ae1f20023b009816231b4ec556" category="list-text">存储类别策略</block>
   <block id="704be31d8e2a42e0c7ff6b6f16b73c3e" category="list-text">将存储标准一次性定义为可重用的模板，捆绑性能、容量和分层要求。所有配置均使用已批准的类，Console 本地部署持续监控工作负载的合规性并识别偏差。</block>
   <block id="6d84cd31d161fe86d10b8600c9e49fd4" category="list-text">设备群管理</block>
@@ -6219,16 +6209,12 @@
   <block id="f54523e7e9970026552c0beada420de7" category="list-text">大型语言模型集成</block>
   <block id="dbebae0d47896a2bb083de1589f27131" category="list-text">连接到您自己的大型语言模型，使用自然语言配置存储、调查警报并获取有关存储环境的上下文答案。</block>
   <block id="8375d985c183af61065e987103e69be9" category="list-text">引导式和自动修复</block>
-  <block id="2d9389b28f495b8afdcdf8f214f11df3" category="list-text">当工作负载偏离其存储类或触发警报时，Console 本地部署会提供 Fix-It 建议。使用引导步骤或一键式自动修复措施，无需手动步骤即可恢复合规性。</block>
   <block id="73c797fde7608d30c65279e6ca248835" category="list-text">通过电子邮件和 Webhook 发送警报</block>
   <block id="69c0257b1ba8a3ba7687d4f7a9883d7f" category="list-text">配置电子邮件和 Webhook 通知渠道，以便在存储条件发生变化时向正确的团队发送警报。Webhook 与您现有的监控和事件管理工具集成。</block>
-  <block id="00c24ecc0e9a6f1c6a5202f40e8c96c1" category="paragraph">控制台本地部署支持本地 ONTAP 集群和 NetApp Backup and Recovery。它与 Active Directory 集成以进行联合身份验证，并支持本地用户的多因素身份验证。</block>
-  <block id="be6ca74d1ea996c7c4fe59d3f22d39a4" category="paragraph">控制台本地部署最适合需要策略驱动的配置、自动合规性检查和完整数据主权的大型本地 ONTAP 环境的组织。</block>
   <block id="0161e3d40bdbea6ca6998c8c60165b33" category="section-title">功能对比</block>
   <block id="bfd15aa26ba0ced782240c4a8b7e517e" category="section-title">存储管理</block>
   <block id="21021ea0e52be8e9c599f4dff41e5be0" category="cell">功能</block>
   <block id="23dad8eedc041cc12dbd56726f7f5a94" category="cell">是（需要 Console 代理）</block>
-  <block id="f92b8f818d9b311ddfe493bf8fd9d4d1" category="cell">是（来自 Console 虚拟机的直接通信）</block>
   <block id="5a33f8c167d1b84a718d0a9ab656e684" category="cell">云存储系统（Amazon FSx for ONTAP、Cloud Volumes ONTAP、Amazon S3 及其他）</block>
   <block id="5caa8b77e08ebd3908f7b342222cc4f7" category="cell">E-Series 和 StorageGRID</block>
   <block id="b003a63279cc18b6fb1177d6fe5ae8b8" category="cell">Digital Advisor，生命周期规划，可持续性</block>
@@ -6237,16 +6223,11 @@
   <block id="d7ae72f8784c3d332b0fa036311ef934" category="cell">用于 AI 辅助操作的大型语言模型集成</block>
   <block id="c72a03504491ce72b87c21f210031a3e" category="section-title">Console 设置和安全性</block>
   <block id="a0e3089d312c100208595d685b4104d2" category="cell">部署模式</block>
-  <block id="9e2f8f0cf1d9ef87b70b0927b7aa6315" category="cell">软件即服务，由 NetApp 托管（提供不同的部署模式）</block>
-  <block id="e94cfdb1bcf6790d1866d9d05ab27a2c" category="cell">您自己的基础架构中的自托管虚拟机</block>
   <block id="85ed230bbcc941c129c9222b688edfe4" category="cell">软件升级</block>
   <block id="18989411927d889b19d609bcc0020172" category="cell">自动，由 NetApp 管理</block>
   <block id="e1ba155a9f2e8c3be94020eef32a0301" category="cell">手动</block>
-  <block id="860d51de2751d60b75aa2bf4908d091f" category="cell">NetApp Console 应用程序（互联网或虚拟机访问）</block>
-  <block id="04628071892bff31fcda3d0180ce0e14" category="cell">控制台虚拟机（本地，无需互联网）</block>
   <block id="a492925ae64557e89b32f29da418b5eb" category="cell">数据主权</block>
   <block id="8128bb2b2b16d567cc51992879a88b83" category="cell">管理流量流向 NetApp Console 平台</block>
-  <block id="9a85d1c8f123f061c5e7f2ebb079e094" category="cell">没有数据或管理流量离开您的环境</block>
   <block id="9c5d46a76492e92eb9d02ae973277f0b" category="cell">Active Directory 集成</block>
   <block id="f45362733fe1dd1af3c58ae64471d466" category="cell">审核日志记录</block>
   <block id="0b9c6eef4e3d3a222eb04e910d252339" category="cell">许可</block>
@@ -6535,8 +6516,6 @@
   <block id="be15bb9dacde4dbbac6fa94a41f457d4" category="list-text">受限模式适用于需要增强安全性和有限连接的组织，例如政府和受监管公司。您将 NetApp Console 安装在自己的公共云中（在政府、主权或商业区域），并且它对 NetApp Console API 端点（托管在 SaaS 应用程序中）的出站连接受到限制。受限模式提供对关键数据服务的访问，包括 AI Data Engine、Cloud Volumes ONTAP、Azure NetApp Files、NetApp Backup and Recovery（在政府和商业区域）和数据分类，以及自动软件升级和身份联合。</block>
   <block id="2f05d6cddb39e99b401c758387957ed6" category="cell">NetApp AI Data Engine</block>
   <block id="424a10335c5c90e5b96111de1934acec" category="cell">AI Data Engine</block>
-  <block id="52ae244e9f2a39b24f6e7062c06f1548" category="inline-link-macro">了解 NetApp Console 本地部署。</block>
-  <block id="a8f4a115cb2472a4344e18b6a59c28a7" category="paragraph"><block ref="a8f4a115cb2472a4344e18b6a59c28a7" category="inline-link-macro-rx"></block></block>
   <block id="ab6e085a179dd5f550dee0092d1b6d67" category="list-text">使用语法 \http://&lt;address&gt;:&lt;port&gt; 或 \https://&lt;address&gt;:&lt;port&gt; 指定服务器。</block>
   <block id="f633c86b0317ff4aa3fa992245e2b77a" category="section-title">2026年10月15日</block>
   <block id="d5961d2b5b60019724bb282ebe1abfef" category="cell">用途 &lt;stdin&gt; 中的未解析指令 - include::endpoints-agent.adoc[tag=nss-endpoints] &lt;stdin&gt; 中的未解析指令 - include::endpoints-agent.adoc[tag=saas-endpoints] &lt;stdin&gt; 中的未解析指令 - include::endpoints-agent.adoc[tag=upgrade-endpoints-saas]</block>
@@ -6801,4 +6780,25 @@
   <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
   <block id="aa7952947f2f2d7cb2dcd5ddc42a073d" category="paragraph">这是一个系统生成的 ID，映射到您的电子邮件。在 *NSS Management* 页面上，您可以从 <block ref="d00df858be0e189f33694973d72292d4" category="inline-image-macro-rx" type="image"></block> 菜单中显示您的电子邮件。</block>
   <block id="0c5289282af3e5447a218d6867cd363a" category="list-text">如果您需要刷新登录凭据令牌，<block ref="d00df858be0e189f33694973d72292d4" category="inline-image-macro-rx" type="image"></block> 菜单中还有 *Update Credentials* 选项。</block>
+  <block id="dad0d3e68d548dfae227d7773de88893" category="summary">将 NetApp Console （SaaS） 与 NetApp Console 本地部署进行比较，后者是用于 ONTAP、StorageGRID 和 E-Series 系统的自托管虚拟机（VM）。</block>
+  <block id="5f4f6efd31ad74e1776ba2ce62c9ef04" category="paragraph">比较 NetApp Console 和 NetApp Console 本地部署，以确定哪一种适合您的环境、存储系统和数据服务。NetApp Console 使用您在环境中部署的 Console 代理。Console 本地部署是一种无代理虚拟机（VM），可通过策略驱动的存储管理来管理本地 ONTAP、StorageGRID 和 E-Series 系统。</block>
+  <block id="0987cd93e23263995c645ae66e101eb6" category="admonition">如果您管理云和本地环境，并希望由 NetApp 处理平台基础架构，请选择 NetApp Console。如果您管理大型本地存储环境，并且需要策略驱动的存储管理以及保留在您自己基础架构中的管理流量，请选择 NetApp Console 本地部署。</block>
+  <block id="98af34df4a0b32e3dc04714102141747" category="paragraph">NetApp 作为 SaaS 应用程序托管并维护 NetApp Console。要管理存储系统，您需要在云或本地环境中部署 Console 代理。代理向外连接到 NetApp Console 平台，并且 NetApp 会自动处理平台身份验证、升级和可用性。</block>
+  <block id="32ef743eec8d1960468ee10a3c5852f2" category="paragraph"><block ref="6c90d7f16c5f8e8c87a61f8328eb6845" category="inline-link-rx"></block>。</block>
+  <block id="ca2cd882d74c9e439ff76c317d9f7f3b" category="paragraph">NetApp Console 支持最广泛的存储系统，包括 Amazon FSx for ONTAP、Cloud Volumes ONTAP、Amazon S3、Google Cloud Storage、本地 ONTAP 集群、E 系列和 StorageGRID。它还提供 NetApp Backup and Recovery、NetApp Disaster Recovery、NetApp Ransomware Resilience、NetApp Copy and Sync、NetApp Data Classification，以及支持合同功能，例如 Digital Advisor、生命周期规划和可持续发展仪表板。</block>
+  <block id="73653f5d96793a5c5e4d817f12d3d4b0" category="paragraph"><block ref="e9e4d6279f770eb657b83e23afef803a" category="inline-link-rx"></block>。</block>
+  <block id="0a14b4daafd351250b1abaa1490abc85" category="paragraph">Console 本地部署允许您在自己的本地基础架构中完全运行 NetApp Console 控制平面。管理流量保留在您的环境中，但以下功能需要出站互联网访问：向 NetApp 发送 AutoSupport 消息、将 NetApp Backup and Recovery 备份至 Amazon S3 或 Azure Blob Storage，以及向您配置的大型语言模型端点发出请求。您可以从虚拟设备镜像部署 Console 本地部署虚拟机 （VM），并像管理 vCenter 环境中的任何其他 VM 一样对其进行管理。无需 Console 代理。Console 本地部署 VM 可直接与您管理的 ONTAP、StorageGRID 和 E-Series 系统进行通信。</block>
+  <block id="ce628c139ad349eba5d7fda8755f3bd5" category="paragraph">Console 本地部署添加了以下功能，这些功能在任何 NetApp Console 部署模式（包括专用模式）中均不可用：</block>
+  <block id="e2d9d1f3da55c0d46b0c81d352e61034" category="list-text">当工作负载偏离其存储类或触发警报时，根据 Fix-It 建议恢复合规性。使用引导步骤或一键式自动修复。</block>
+  <block id="c12e1088f6a97dccd16e03a9851d31da" category="paragraph">控制台本地部署支持本地 ONTAP 群集、StorageGRID 和 E 系列系统、NetApp Backup and Recovery 以及 <block ref="e7c93768ccad6f29f731bd2947f987c7" category="inline-link-macro-rx"></block>。它与 Active Directory 集成，并支持为本地用户进行多因素身份验证。</block>
+  <block id="ac2d7625e323010740bb75ef56225b3d" category="inline-link-macro">了解 NetApp Console 本地部署</block>
+  <block id="c2a59b63c72aa3ae5779c3af980c6f42" category="paragraph"><block ref="2ce5a230a063cd360afdb607c74b52f8" category="inline-link-macro-rx"></block>。</block>
+  <block id="f737a3af5bdb18ac337e64c528508b3d" category="cell">是（来自控制台本地部署虚拟机的直接通信）</block>
+  <block id="8c1c46a6889959a7bb4de9b163cfa96b" category="cell">ONTAP 升级</block>
+  <block id="18f57d600a92c92b9c8e184c2871790b" category="cell">ONTAP MetroCluster</block>
+  <block id="879279881b2571740b5090da5a44355e" category="cell">软件即服务，由 NetApp 托管。在受限模式和私有模式下，您可以将其安装在自己的环境中。</block>
+  <block id="776d6554a0c20f59c7433049ad84c8cd" category="cell">自有基础架构中的自托管虚拟机</block>
+  <block id="71a46466d77d0cd5d50207eac1b0c7fb" category="cell">NetApp Console 应用程序（互联网或虚拟机访问）</block>
+  <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">控制台本地部署 VM</block>
+  <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">管理流量保留在您的环境中，但 AutoSupport 消息、到 Amazon S3 或 Azure Blob 存储的 Backup and Recovery 备份，以及对您配置的大型语言模型端点的请求除外</block>
 </blocks>
