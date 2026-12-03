@@ -129,7 +129,7 @@ Licenses and subscriptions 管理
 
 * BYOL
 +
-对于Cloud Volumes ONTAP，BYOL 支持基于容量的许可和基于节点的许可。
+对于 Cloud Volumes ONTAP，BYOL 仅支持基于容量的许可。
 
 
 | 否 
