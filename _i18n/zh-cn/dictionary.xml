@@ -6635,8 +6635,6 @@
   <block id="97f24ed31777b3bd8d26d07190c01fc3" category="section-title">步骤 3：查看控制台代理主机要求</block>
   <block id="401fbe89b6129733dcd495b05f8a1a32" category="paragraph">如果要在自己的 Linux 主机上手动安装，请确保该主机满足所需的操作系统、内存和端口要求。</block>
   <block id="e9234a7a200b032764de1cd108d0a5d2" category="section-title">步骤 4：准备 Podman 或 Docker Engine 进行手动安装</block>
-  <block id="d0efedf041f27035e90adb1c517cf0a5" category="inline-link-macro">手动安装主题</block>
-  <block id="94c21f3355f3f22bc150386d9456ba1d" category="paragraph">对于手动安装，请按照 <block ref="814641b3d308e1c9e145ab80d889d6a3" category="inline-link-macro-rx"></block> 中的说明安装和配置 Podman 或 Docker Engine。</block>
   <block id="7d3013b86b31f6abc8d8edfaef3cdf74" category="section-title">第 5 步：为受限模式准备网络访问</block>
   <block id="d0735e693bbf835956a33a616cf9437d" category="list-text">在受限模式下，用户从连接到 Console 代理虚拟机的浏览器访问 Console 的本地界面。当用户在 Console 中完成某些操作时，其浏览器必须能够访问下面列出的端点。</block>
   <block id="b455674e4a1b636fed9c3b9e02dddb12" category="cell">\https://services.cloud.netapp.com</block>
@@ -6800,4 +6798,8 @@
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">管理流量保留在您的环境中，但 AutoSupport 消息、到 Amazon S3 或 Azure Blob 存储的 Backup and Recovery 备份，以及对您配置的大型语言模型端点的请求除外</block>
   <block id="bbb18ca21baab0f669c95eaeb534b782" category="paragraph">对于 Cloud Volumes ONTAP，BYOL 仅支持基于容量的许可。</block>
   <block id="dc95dbabe56c5787e70ac3ecfa6fafe5" category="paragraph"><block ref="dc95dbabe56c5787e70ac3ecfa6fafe5" category="inline-link-rx"></block></block>
+  <block id="5db8c73abdb48d27c862a00a035b7535" category="paragraph">安装控制台代理之前，在 Linux 主机上安装和配置 Podman 或 Docker Engine。</block>
+  <block id="08f35e050453e840086dfd7e393f18a9" category="inline-link-macro">了解如何准备 Podman 或 Docker Engine</block>
+  <block id="129cd6894a40db3d3bc1a393a88b4226" category="paragraph"><block ref="610d10c6b531ba356f6749dc5bc9836d" category="inline-link-macro-rx"></block>。</block>
+  <block id="0fb8093e702225dcd718b7941abb667f" category="paragraph">对于手动安装，请先在 Linux 主机上安装 Podman 或 Docker Engine，然后再安装控制台代理。</block>
 </blocks>
